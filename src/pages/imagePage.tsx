@@ -41,7 +41,7 @@ export default function ImagePage() {
           resizeMode="contain"
         />
       )}
-      <CustomButton label="Back Home" onPress={() => navigation.navigate("Home")} style={styles.button} />
+      <CustomButton variant="ghost" label="Back Home" onPress={() => navigation.navigate("Home")} style={styles.button} />
     </View>
   );
 }

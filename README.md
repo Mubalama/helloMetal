@@ -18,7 +18,7 @@ A mobile app to display alert and display dog image from api when buttons are pr
    **Clone or Download the Project**
 
    ```bash
-   git clone | or download Zip file and open in your prefered editor
+   git clone https://github.com/Mubalama/helloMetal.git | or download Zip file and open in your prefered editor
    cd helloMetal
    To Install dependencies: from terminal and run #`npx expo install`
    For particular dependecies Ex: in our project use:
